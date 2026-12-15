@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "express": "^5.3.0",
+    "jose": "^6.3.1"
+  },
+  "name": "poc-oauth2",
+  "description": "Prova de conceito de login com OAuth2 / OpenID Connect e de proteção de uma API com access token (JWT).",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/victoriacfigueiredo/poc-oauth2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/victoriacfigueiredo/poc-oauth2/issues"
+  },
+  "homepage": "https://github.com/victoriacfigueiredo/poc-oauth2#readme",
+  "type": "module"
+}
